@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My School Webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #2980b9;
+            background-color: #e8f4fc;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        .media-section {
+            margin: 30px 0;
+            padding: 15px;
+            border: 2px dashed #bdc3c7;
+            border-radius: 8px;
+        }
+        
+        .image-gallery {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .image-gallery img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border: 3px solid #3498db;
+            border-radius: 8px;
+        }
+        
+        audio, video {
+            width: 100%;
+            max-width: 600px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+        
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: 3px solid #2c3e50;
+            border-radius: 8px;
+        }
+        
+        .caption {
+            text-align: center;
+            font-style: italic;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+        
+        .note {
+            background-color: #fffacd;
+            padding: 10px;
+            border-left: 4px solid #ffd700;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My School - DAV Public School</h1>
+        
+        <div class="note">
+            <strong>Note:</strong> This webpage is created by Rohan Sharma, Class 9-A for computer project.
+        </div>
+        
+        <div class="media-section">
+            <h2>📸 Our School Campus</h2>
+            <div class="image-gallery">
+                <div>
+                    <img src="school-building.jpg" alt="School Main Building">
+                    <p class="caption">Main Building</p>
+                </div>
+                <div>
+                    <img src="playground.jpg" alt="School Playground">
+                    <p class="caption">Playground</p>
+                </div>
+                <div>
+                    <img src="library.jpg" alt="School Library">
+                    <p class="caption">Library</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="media-section">
+            <h2>🎵 School Song</h2>
+            <p>Listen to our school anthem:</p>
+            <audio controls>
+                <source src="school-song.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p class="caption">School Anthem - "Vidya Dadaati Vinayam"</p>
+        </div>
+        
+        <div class="media-section">
+            <h2>🎬 Annual Day Function</h2>
+            <p>Watch highlights from our last Annual Day celebration:</p>
+            <video controls poster="annual-day-poster.jpg">
+                <source src="annual-day-2024.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p class="caption">Annual Day 2024 - Cultural Program</p>
+        </div>
+        
+        <div class="media-section">
+            <h2>🗺️ How to Reach Our School</h2>
+            <p>Find our location on Google Maps:</p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.366325456789!2d77.20986531508267!3d28.613891982425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce2a99fffffff%3A0x1234567890abcdef!2sDelhi!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        
+        <div class="media-section">
+            <h2>📊 Educational Videos</h2>
+            <p>Learn from our YouTube channel:</p>
+            <iframe 
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                title="Educational Video" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+            <p class="caption">Science Experiment - Class 9</p>
+        </div>
+        
+        <div class="note">
+            <strong>Project Submitted To:</strong> Computer Teacher - Mrs. Sharma<br>
+            <strong>Date:</strong> 15th March 2024<br>
+            <strong>Class:</strong> 9-A | <strong>Roll No:</strong> 25
+        </div>
+    </div>
+</body>
+</html>
